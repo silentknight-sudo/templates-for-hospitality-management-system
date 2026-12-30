@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.png"><title>Vendor Panel — List Your Property</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f0f12;color:#fff;display:flex;min-height:100vh}
+aside{width:230px;background:#15151b;border-right:1px solid #26262f;padding:22px 16px;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;margin-bottom:28px}.brand img{width:38px;height:38px;border-radius:10px}
+nav a{display:block;color:#b8b8c0;text-decoration:none;padding:11px 12px;border-radius:10px;margin:4px 0}
+nav a.on,nav a:hover{background:#e11d2e;color:#fff}
+main{flex:1;padding:28px;max-width:1150px}
+h1{margin:0 0 4px;font-size:28px}.sub{color:#a8a8b2;margin:0 0 24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px}
+.stat,.panel{background:#191920;border:1px solid #26262f;border-radius:16px;padding:20px}
+.stat b{font-size:28px;display:block}.stat span{color:#a8a8b2}.up{color:#34d399;font-size:13px}
+.panel{margin-bottom:24px}.panel h2{margin:0 0 6px;font-size:19px}.panel p{color:#a8a8b2;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label{font-size:13px;color:#a8a8b2;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;background:#101016;border:1px solid #2c2c38;color:#fff;border-radius:10px;padding:11px 12px;font:inherit}
+textarea{min-height:84px;resize:vertical}.full{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid #2c2c38;border-radius:999px;padding:8px 14px;cursor:pointer;color:#cfcfd6}
+.chip.on{background:#e11d2e;border-color:#e11d2e;color:#fff}
+.upload{border:1.5px dashed #3a3a48;border-radius:14px;padding:26px;text-align:center;color:#a8a8b2}
+.btn{background:#e11d2e;color:#fff;border:0;padding:13px 26px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;margin-top:18px}
+.listing{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #26262f}
+.listing:last-child{border-bottom:0}.listing b{display:block}.listing span{color:#a8a8b2;font-size:14px}
+.pill{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;height:fit-content}
+.ok{background:#064e3b;color:#6ee7b7}.wait{background:#713f12;color:#fcd34d}
+@media(max-width:760px){aside{display:none}main{padding:18px}}
+</style></head><body>
+<aside>
+<div class="brand"><img src="../logo.png" alt="">Studio Ads Pro</div>
+<nav>
+<a class="on" href="#">List your property</a><a href="#">My listings</a><a href="#">Bookings</a><a href="#">Calendar</a><a href="#">Earnings</a><a href="#">Messages</a><a href="#">Profile</a>
+</nav>
+</aside>
+<main>
+<h1>Vendor Panel</h1><p class="sub">Property owners list and manage their stays here — photos, pricing, availability and earnings.</p>
+<section class="stats">
+<div class="stat"><span>My properties</span><b>3</b><span>2 live · 1 in review</span></div>
+<div class="stat"><span>Earnings this month</span><b>₹64,200</b><span class="up">▲ 21% vs last month</span></div>
+<div class="stat"><span>Upcoming bookings</span><b>9</b><span>Next check-in 02 Jan</span></div>
+<div class="stat"><span>Average rating</span><b>4.9</b><span>From 132 reviews</span></div>
+</section>
+<section class="panel"><h2>List a new property</h2><p>Fill the details — our team verifies and publishes your listing.</p>
+<div class="grid">
+<div><label>Property name</label><input placeholder="e.g. Basera Villa"></div>
+<div><label>Property type</label><select><option>Villa</option><option>Apartment</option><option>Haveli</option><option>Cottage</option><option>Resort</option><option>Camp</option></select></div>
+<div><label>City</label><input placeholder="Goa"></div>
+<div><label>Full address</label><input placeholder="Street, area, PIN"></div>
+<div><label>Guests</label><input type="number" value="6"></div>
+<div><label>Bedrooms</label><input type="number" value="3"></div>
+<div><label>Bathrooms</label><input type="number" value="2"></div>
+<div><label>Price per night (₹)</label><input type="number" placeholder="4500"></div>
+<div class="full"><label>Description</label><textarea placeholder="Tell guests what makes your place special…"></textarea></div>
+<div class="full"><label>Amenities</label><div class="chips">
+<span class="chip on">Pool</span><span class="chip on">Wi-Fi</span><span class="chip">Breakfast</span><span class="chip on">Parking</span><span class="chip">AC</span><span class="chip">Kitchen</span><span class="chip">Pet friendly</span><span class="chip">Workspace</span>
+</div></div>
+<div class="full"><label>Photos</label><div class="upload">Drag &amp; drop property photos here<br><small>JPG / PNG · minimum 5 photos recommended</small></div></div>
+</div>
+<button class="btn" onclick="this.textContent='Submitted for review ✓'">Submit listing</button>
+</section>
+<section class="panel"><h2>My listings</h2>
+<div class="listing"><div><b>Basera Villa, Goa</b><span>₹4,500/night · 82% occupancy · 4.9 rating</span></div><span class="pill ok">Live</span></div>
+<div class="listing"><div><b>Padav Beach Apartment</b><span>₹3,200/night · 71% occupancy · 4.8 rating</span></div><span class="pill ok">Live</span></div>
+<div class="listing"><div><b>Musafir Desert Camp</b><span>₹2,800/night · photos under verification</span></div><span class="pill wait">In review</span></div>
+</section>
+</main>
+<script>document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>c.classList.toggle('on'))</script>
+</body></html>

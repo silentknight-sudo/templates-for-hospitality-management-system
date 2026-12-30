@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Basera Vendor Panel — List Your Property</title><style>*{box-sizing:border-box}body{margin:0;font-family:'Figtree',system-ui,sans-serif;background:#ffffff;color:#222222;display:flex;min-height:100vh}
+aside{width:230px;background:#ffffff;border-right:1px solid #ebebeb;padding:22px 16px;position:sticky;top:0;height:100vh}
+.brand{font-weight:800;font-size:22px;margin-bottom:28px;color:#ff385c}
+nav a{display:block;color:#717171;text-decoration:none;padding:11px 12px;border-radius:16px;margin:4px 0}
+nav a.on,nav a:hover{background:#ff385c;color:#ffffff}
+main{flex:1;padding:28px;max-width:1150px}h1{margin:0 0 4px;font-size:28px}.sub{color:#717171;margin:0 0 24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px}
+.stat,.panel{background:#ffffff;border:1px solid #ebebeb;border-radius:16px;padding:20px}
+.stat b{font-size:28px;display:block}.stat span{color:#717171}.up{color:#16a34a;font-size:13px}
+.panel{margin-bottom:24px;overflow-x:auto}.panel h2{margin:0 0 6px;font-size:19px}.panel p{color:#717171;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;min-width:560px}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid #ebebeb}
+th{color:#717171;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+.pill{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600}
+.ok{background:#dcfce7;color:#166534}.wait{background:#fef3c7;color:#92400e}.new{background:#ff385c;color:#ffffff}
+.bars{display:flex;align-items:flex-end;gap:10px;height:150px}.bar{flex:1;background:#ff385c;border-radius:8px 8px 0 0;opacity:.85}
+.labels{display:flex;gap:10px;color:#717171;font-size:12px}.labels span{flex:1;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label{font-size:13px;color:#717171;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;background:#ffffff;border:1px solid #ebebeb;color:#222222;border-radius:10px;padding:11px 12px;font:inherit}
+textarea{min-height:84px}.full{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid #ebebeb;border-radius:999px;padding:8px 14px;cursor:pointer;color:#717171}
+.chip.on{background:#ff385c;color:#ffffff}
+.upload{border:1.5px dashed #ebebeb;border-radius:16px;padding:26px;text-align:center;color:#717171}
+.btn{background:#ff385c;color:#ffffff;border:0;padding:13px 26px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;margin-top:18px}
+.listing{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #ebebeb}
+.listing span{color:#717171;font-size:14px}
+@media(max-width:760px){aside{display:none}main{padding:18px}}</style></head><body>
+<aside><div class="brand">Basera</div><nav><a class="on" href="#">List your property</a><a href="#">My listings</a><a href="#">Bookings</a><a href="#">Calendar</a><a href="#">Earnings</a><a href="#">Messages</a><a href="../admin/">Admin panel</a><a href="../">View website</a></nav></aside>
+<main><h1>Basera Vendor Panel</h1><p class="sub">Property owners list and manage their stays — in the Basera theme.</p>
+<section class="stats">
+<div class="stat"><span>My properties</span><b>3</b><span>2 live · 1 in review</span></div>
+<div class="stat"><span>Earnings this month</span><b>₹64,200</b><span class="up">▲ 21% vs last month</span></div>
+<div class="stat"><span>Upcoming bookings</span><b>9</b><span>Next check-in 02 Jan</span></div>
+<div class="stat"><span>Average rating</span><b>4.9</b><span>From 132 reviews</span></div></section>
+<section class="panel"><h2>List a new property</h2><p>Fill the details — our team verifies and publishes your listing.</p>
+<div class="grid">
+<div><label>Property name</label><input placeholder="e.g. Basera Villa"></div>
+<div><label>Property type</label><select><option>Villa</option><option>Apartment</option><option>Haveli</option><option>Cottage</option><option>Resort</option><option>Camp</option></select></div>
+<div><label>City</label><input placeholder="Goa"></div>
+<div><label>Full address</label><input placeholder="Street, area, PIN"></div>
+<div><label>Guests</label><input type="number" value="6"></div>
+<div><label>Bedrooms</label><input type="number" value="3"></div>
+<div><label>Bathrooms</label><input type="number" value="2"></div>
+<div><label>Price per night (₹)</label><input type="number" placeholder="4500"></div>
+<div class="full"><label>Description</label><textarea placeholder="Tell guests what makes your place special…"></textarea></div>
+<div class="full"><label>Amenities</label><div class="chips"><span class="chip on">Pool</span><span class="chip on">Wi-Fi</span><span class="chip">Breakfast</span><span class="chip on">Parking</span><span class="chip">AC</span><span class="chip">Kitchen</span><span class="chip">Pet friendly</span><span class="chip">Workspace</span></div></div>
+<div class="full"><label>Photos</label><div class="upload">Drag &amp; drop property photos here<br><small>JPG / PNG · minimum 5 photos recommended</small></div></div>
+</div><button class="btn" onclick="this.textContent='Submitted for review ✓'">Submit listing</button></section>
+<section class="panel"><h2>My listings</h2>
+<div class="listing"><div><b>Basera Villa, Goa</b><span>₹4,500/night · 82% occupancy · 4.9 rating</span></div><span class="pill ok">Live</span></div>
+<div class="listing"><div><b>Basera Beach Apartment</b><span>₹3,200/night · 71% occupancy · 4.8 rating</span></div><span class="pill ok">Live</span></div>
+<div class="listing"><div><b>Basera Desert Camp</b><span>₹2,800/night · photos under verification</span></div><span class="pill wait">In review</span></div></section>
+</main><script>document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>c.classList.toggle('on'))</script></body></html>

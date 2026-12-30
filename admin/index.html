@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.png"><title>Admin Panel — Hospitality Management</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f0f12;color:#fff;display:flex;min-height:100vh}
+aside{width:230px;background:#15151b;border-right:1px solid #26262f;padding:22px 16px;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;margin-bottom:28px}.brand img{width:38px;height:38px;border-radius:10px}
+nav a{display:block;color:#b8b8c0;text-decoration:none;padding:11px 12px;border-radius:10px;margin:4px 0}
+nav a.on,nav a:hover{background:#e11d2e;color:#fff}
+main{flex:1;padding:28px;max-width:1150px}
+h1{margin:0 0 4px;font-size:28px}.sub{color:#a8a8b2;margin:0 0 24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px}
+.stat,.panel{background:#191920;border:1px solid #26262f;border-radius:16px;padding:20px}
+.stat b{font-size:28px;display:block}.stat span{color:#a8a8b2}.up{color:#34d399;font-size:13px}
+.panel{margin-bottom:24px;overflow-x:auto}.panel h2{margin:0 0 16px;font-size:19px}
+table{width:100%;border-collapse:collapse;min-width:560px}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid #26262f}
+th{color:#a8a8b2;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+.pill{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600}
+.ok{background:#064e3b;color:#6ee7b7}.wait{background:#713f12;color:#fcd34d}.new{background:#7f1d2d;color:#fda4af}
+.bars{display:flex;align-items:flex-end;gap:10px;height:150px;padding-top:10px}
+.bar{flex:1;background:linear-gradient(#e11d2e,#7f1d2d);border-radius:8px 8px 0 0;min-height:12px}
+.labels{display:flex;gap:10px;color:#888;font-size:12px}.labels span{flex:1;text-align:center}
+@media(max-width:760px){aside{display:none}main{padding:18px}}
+</style></head><body>
+<aside>
+<div class="brand"><img src="../logo.png" alt="">Studio Ads Pro</div>
+<nav>
+<a class="on" href="#">Dashboard</a><a href="#">Bookings</a><a href="#">Properties</a><a href="#">Enquiries</a><a href="#">Guests</a><a href="#">Payments</a><a href="#">Reviews</a><a href="#">Settings</a>
+</nav>
+</aside>
+<main>
+<h1>Admin Panel</h1><p class="sub">Hospitality management dashboard theme — bookings, properties, enquiries and revenue in one place.</p>
+<section class="stats">
+<div class="stat"><span>Total bookings</span><b>1,284</b><span class="up">▲ 18% this month</span></div>
+<div class="stat"><span>Revenue</span><b>₹8.6L</b><span class="up">▲ 24% this month</span></div>
+<div class="stat"><span>Properties live</span><b>46</b><span>Across 6 cities</span></div>
+<div class="stat"><span>New enquiries</span><b>92</b><span class="up">12 today</span></div>
+</section>
+<section class="panel"><h2>Revenue — last 7 months</h2>
+<div class="bars"><div class="bar" style="height:38%"></div><div class="bar" style="height:48%"></div><div class="bar" style="height:44%"></div><div class="bar" style="height:62%"></div><div class="bar" style="height:74%"></div><div class="bar" style="height:86%"></div><div class="bar" style="height:100%"></div></div>
+<div class="labels"><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+</section>
+<section class="panel"><h2>Recent bookings</h2>
+<table><tr><th>Guest</th><th>Property</th><th>Check-in</th><th>Nights</th><th>Amount</th><th>Status</th></tr>
+<tr><td>Rahul Sharma</td><td>Basera Villa, Goa</td><td>02 Jan</td><td>3</td><td>₹18,450</td><td><span class="pill ok">Confirmed</span></td></tr>
+<tr><td>Priya Nair</td><td>Thikana Haveli, Jaipur</td><td>04 Jan</td><td>2</td><td>₹24,900</td><td><span class="pill ok">Confirmed</span></td></tr>
+<tr><td>Aman Gupta</td><td>Musafir Mud House, Jaisalmer</td><td>06 Jan</td><td>4</td><td>₹11,200</td><td><span class="pill wait">Pending</span></td></tr>
+<tr><td>Sneha Rao</td><td>Padav Beach Apartment</td><td>08 Jan</td><td>5</td><td>₹31,750</td><td><span class="pill new">New enquiry</span></td></tr>
+</table></section>
+<section class="panel"><h2>Properties</h2>
+<table><tr><th>Property</th><th>City</th><th>Occupancy</th><th>Rating</th><th>Status</th></tr>
+<tr><td>Basera Villa</td><td>Goa</td><td>82%</td><td>4.9</td><td><span class="pill ok">Live</span></td></tr>
+<tr><td>Thikana Haveli</td><td>Jaipur</td><td>76%</td><td>4.8</td><td><span class="pill ok">Live</span></td></tr>
+<tr><td>Aangan Courtyard Suites</td><td>Udaipur</td><td>69%</td><td>4.9</td><td><span class="pill ok">Live</span></td></tr>
+<tr><td>Musafir Desert Camp</td><td>Jaisalmer</td><td>58%</td><td>4.7</td><td><span class="pill wait">Review</span></td></tr>
+</table></section>
+</main></body></html>

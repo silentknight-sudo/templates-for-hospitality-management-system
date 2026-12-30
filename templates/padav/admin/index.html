@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Padav Admin Panel</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#f2fbf9;color:#123332;display:flex;min-height:100vh}
+aside{width:230px;background:#ffffff;border-right:1px solid #d7efe9;padding:22px 16px;position:sticky;top:0;height:100vh}
+.brand{font-weight:800;font-size:22px;margin-bottom:28px;color:#0d9488}
+nav a{display:block;color:#5f7d7a;text-decoration:none;padding:11px 12px;border-radius:24px;margin:4px 0}
+nav a.on,nav a:hover{background:#0d9488;color:#ffffff}
+main{flex:1;padding:28px;max-width:1150px}h1{margin:0 0 4px;font-size:28px}.sub{color:#5f7d7a;margin:0 0 24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px}
+.stat,.panel{background:#ffffff;border:1px solid #d7efe9;border-radius:24px;padding:20px}
+.stat b{font-size:28px;display:block}.stat span{color:#5f7d7a}.up{color:#16a34a;font-size:13px}
+.panel{margin-bottom:24px;overflow-x:auto}.panel h2{margin:0 0 6px;font-size:19px}.panel p{color:#5f7d7a;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;min-width:560px}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid #d7efe9}
+th{color:#5f7d7a;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+.pill{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600}
+.ok{background:#dcfce7;color:#166534}.wait{background:#fef3c7;color:#92400e}.new{background:#0d9488;color:#ffffff}
+.bars{display:flex;align-items:flex-end;gap:10px;height:150px}.bar{flex:1;background:#0d9488;border-radius:8px 8px 0 0;opacity:.85}
+.labels{display:flex;gap:10px;color:#5f7d7a;font-size:12px}.labels span{flex:1;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label{font-size:13px;color:#5f7d7a;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;background:#f2fbf9;border:1px solid #d7efe9;color:#123332;border-radius:10px;padding:11px 12px;font:inherit}
+textarea{min-height:84px}.full{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid #d7efe9;border-radius:999px;padding:8px 14px;cursor:pointer;color:#5f7d7a}
+.chip.on{background:#0d9488;color:#ffffff}
+.upload{border:1.5px dashed #d7efe9;border-radius:24px;padding:26px;text-align:center;color:#5f7d7a}
+.btn{background:#0d9488;color:#ffffff;border:0;padding:13px 26px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;margin-top:18px}
+.listing{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #d7efe9}
+.listing span{color:#5f7d7a;font-size:14px}
+@media(max-width:760px){aside{display:none}main{padding:18px}}</style></head><body>
+<aside><div class="brand">Padav</div><nav><a class="on" href="#">Dashboard</a><a href="#">Bookings</a><a href="#">Properties</a><a href="#">Enquiries</a><a href="#">Guests</a><a href="#">Payments</a><a href="#">Reviews</a><a href="../vendor/">Vendor panel</a><a href="../">View website</a></nav></aside>
+<main><h1>Padav Admin Panel</h1><p class="sub">Bookings, properties, enquiries and revenue — in the Padav theme.</p>
+<section class="stats">
+<div class="stat"><span>Total bookings</span><b>1,284</b><span class="up">▲ 18% this month</span></div>
+<div class="stat"><span>Revenue</span><b>₹8.6L</b><span class="up">▲ 24% this month</span></div>
+<div class="stat"><span>Properties live</span><b>46</b><span>Across 6 cities</span></div>
+<div class="stat"><span>New enquiries</span><b>92</b><span class="up">12 today</span></div></section>
+<section class="panel"><h2>Revenue — last 7 months</h2>
+<div class="bars"><div class="bar" style="height:38%"></div><div class="bar" style="height:48%"></div><div class="bar" style="height:44%"></div><div class="bar" style="height:62%"></div><div class="bar" style="height:74%"></div><div class="bar" style="height:86%"></div><div class="bar" style="height:100%"></div></div>
+<div class="labels"><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></section>
+<section class="panel"><h2>Recent bookings</h2>
+<table><tr><th>Guest</th><th>Property</th><th>Check-in</th><th>Nights</th><th>Amount</th><th>Status</th></tr>
+<tr><td>Rahul Sharma</td><td>Padav Villa, Goa</td><td>02 Jan</td><td>3</td><td>₹18,450</td><td><span class="pill ok">Confirmed</span></td></tr>
+<tr><td>Priya Nair</td><td>Padav Haveli, Jaipur</td><td>04 Jan</td><td>2</td><td>₹24,900</td><td><span class="pill ok">Confirmed</span></td></tr>
+<tr><td>Aman Gupta</td><td>Padav Cottage, Manali</td><td>06 Jan</td><td>4</td><td>₹11,200</td><td><span class="pill wait">Pending</span></td></tr>
+<tr><td>Sneha Rao</td><td>Padav Beach Apartment</td><td>08 Jan</td><td>5</td><td>₹31,750</td><td><span class="pill new">New enquiry</span></td></tr></table></section>
+<section class="panel"><h2>Properties</h2>
+<table><tr><th>Property</th><th>City</th><th>Occupancy</th><th>Rating</th><th>Status</th></tr>
+<tr><td>Padav Villa</td><td>Goa</td><td>82%</td><td>4.9</td><td><span class="pill ok">Live</span></td></tr>
+<tr><td>Padav Haveli</td><td>Jaipur</td><td>76%</td><td>4.8</td><td><span class="pill ok">Live</span></td></tr>
+<tr><td>Padav Suites</td><td>Udaipur</td><td>69%</td><td>4.9</td><td><span class="pill ok">Live</span></td></tr>
+<tr><td>Padav Camp</td><td>Jaisalmer</td><td>58%</td><td>4.7</td><td><span class="pill wait">Review</span></td></tr></table></section>
+</main></body></html>
